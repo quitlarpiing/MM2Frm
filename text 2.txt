@@ -1,0 +1,20 @@
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua"))()
+
+local Window = Library.CreateLib("6iix’s Scripts", "BloodTheme") 
+
+local Tab = Window:NewTab("MM2")
+
+local Section = Tab:NewSection("XHub")
+
+Section:NewButton("Execute", "ButtonInfo", function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Au0yX/Community/main/XhubMM2"))()
+    print("Clicked")
+end)
+
+local Section =
+Tab:NewSection("Autofarm")
+
+Section:NewButton("Execute", "ButtonInfo", function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/quitlarpiing/AutoFarm/refs/heads/main/gZfWssZ.txt"))()
+    print("Clicked")
+end)
